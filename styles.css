@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+.footer {
+  background-color: #6b9b8d; 
+    color: black;
+  padding: 40px 60px;
+}
+
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+
+.newsletter {
+  max-width: 460px;
+}
+.newsletter h3 {
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  font-size: 18px;
+}
+.newsletter input[type="email"] {
+  padding: 10px;
+  border: none;
+  background-color: white; 
+  border-radius: 4px;
+  width: 220px;
+  margin-right: 10px;
+}
+.newsletter button {
+  background-color: peru; 
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+
+.columns {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+.col h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.col p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+
+hr {
+  border: none;
+  border-top: 1px solid sienna; 
+  margin: 30px 0;
+}
+
+
+.footer-bottom {
+  padding-bottom: 10px;
+}
+.logo {
+  color: white;
+  font-weight: 500;
+  letter-spacing: 3px;
+  margin: 0;
+}
+.logo-accent {
+  color: peru; 
+}
+
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .columns {
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 18px;
+  }
+
+  .newsletter input[type="email"] {
+    width: 240px;
+    margin-right: 8px;
+  }
+
+  .logo {
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+
+
+@media (max-width: 375px) {
+  .footer {
+    padding: 22px 12px;
+  }
+
+  .newsletter input[type="email"],
+  .newsletter button {
+    width: 100%;
+    display: block;
+    margin: 6px 0;
+  }
+
+  .columns {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .col {
+    text-align: center;
+  }
+
+  hr {
+    margin: 20px 0;
+  }
+}
